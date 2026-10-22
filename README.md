@@ -10,15 +10,15 @@
 
 ## About Me
 
-Hi, I'm **Shruti Priya**, a graduate student pursuing an **MS in Engineering Science — Data Science at the University at Buffalo, SUNY**. I completed my B.Tech at **NIT Jamshedpur, India, in 2026**.
+Hi, I'm **Shruti Priya**, a graduate student pursuing an **MS in Engineering Science - Data Science at the University at Buffalo, SUNY**. I completed my B.Tech at **NIT Jamshedpur, India, in 2026**.
 
-I'm passionate about building AI systems that bridge research and real-world impact. My interests span Artificial Intelligence, Machine Learning, Computer Vision, Generative AI, and Agentic AI Systems.
+I'm passionate about building AI systems that bridge research and real-world impact. My interests include Artificial Intelligence, Machine Learning, Computer Vision, Generative AI, and Agentic AI Systems.
 
-- 🎓 **Currently pursuing:** MS in Engineering Science — Data Science at the University at Buffalo.
+- 🎓 **Currently pursuing:** MS in Engineering Science - Data Science at the University at Buffalo.
 - 🤖 **Research interests:** Computer Vision, Medical AI, Generative AI, Agentic Systems, and ML-based Anomaly Detection.
 - 💼 **Industry experience:** Data Science at PayPal and Computer Vision at Sarvam.ai.
-- 🔬 **Research experience:** DYSL–DRDO, Technical University of Crete, and the Machine Vision and Intelligence Lab at NIT Jamshedpur.
-- 🚀 **Startup experience:** Founding Engineer & Chief of Staff at ByteSky Technologies, working on AI/ML solutions and GPU computing infrastructure.
+- 🔬 **Research experience:** DYSL-DRDO, Technical University of Crete, and the Machine Vision and Intelligence Lab at NIT Jamshedpur.
+- 🚀 **Startup experience:** Founding Engineer and Chief of Staff at ByteSky Technologies, working on AI/ML solutions and GPU computing infrastructure.
 - 📄 **Research:** Medical image analysis, brain lesion detection, and ML-based anomaly detection.
 - 🌱 **Currently exploring:** Agentic AI, advanced deep learning architectures, and scalable ML systems.
 
@@ -32,7 +32,7 @@ I'm passionate about building AI systems that bridge research and real-world imp
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
 </div>
 
-### Machine Learning & Deep Learning
+### Machine Learning and Deep Learning
 
 <div align="left">
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
@@ -43,7 +43,7 @@ I'm passionate about building AI systems that bridge research and real-world imp
   <img src="https://img.shields.io/badge/timm-222222?style=for-the-badge&logoColor=white" alt="timm" />
 </div>
 
-### Data Science & Visualization
+### Data Science and Visualization
 
 <div align="left">
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
@@ -53,7 +53,7 @@ I'm passionate about building AI systems that bridge research and real-world imp
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
 </div>
 
-### Generative AI & Application Development
+### Generative AI and Application Development
 
 <div align="left">
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
@@ -64,7 +64,7 @@ I'm passionate about building AI systems that bridge research and real-world imp
   <img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Generative AI" />
 </div>
 
-### Tools & Platforms
+### Tools and Platforms
 
 <div align="left">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -76,36 +76,36 @@ I'm passionate about building AI systems that bridge research and real-world imp
 
 ---
 
-## Research & Professional Experience
+## Research and Professional Experience
 
-### 💳 Data Science Intern — PayPal
+### 💳 Data Science Intern - PayPal
 - Worked on data-driven and AI-focused problems, applying analytical approaches to real-world challenges.
 
-### 🤖 Computer Vision Intern — Sarvam.ai
+### 🤖 Computer Vision Intern - Sarvam.ai
 - Worked on conversational document intelligence, information extraction, and parsing of Indic-language documents.
 
-### 🔬 Research Intern — DYSL–DRDO, Hyderabad
+### 🔬 Research Intern - DYSL-DRDO, Hyderabad
 - Explored AI/ML approaches for optimization of 3D and 4D printing techniques involving Nitinol.
 
-### 🧠 Visiting Student Researcher — Technical University of Crete, Greece
+### 🧠 Visiting Student Researcher - Technical University of Crete, Greece
 - Participated through the Erasmus+ program.
 - Conducted research involving MRI brain lesion detection and ML-based anomaly detection.
 
-### 🏭 Researcher — Machine Vision and Intelligence Lab, NIT Jamshedpur
+### 🏭 Researcher - Machine Vision and Intelligence Lab, NIT Jamshedpur
 - Worked on steel surface defect detection and classification using Vision Transformers.
 
-### 🚀 Founding Engineer & Chief of Staff — ByteSky Technologies
+### 🚀 Founding Engineer and Chief of Staff - ByteSky Technologies
 - Contributed to AI/ML product development and GPU computing infrastructure initiatives.
 
 ---
 
-## Achievements & Recognition
+## Achievements and Recognition
 
 - ✈️ **6th place globally** in the Technical Design Report category at SAE Aero Design West 2025, USA, representing India and NIT Jamshedpur.
 - 📄 Co-authored research associated with an IEEE Journal of Biomedical and Health Informatics (JBHI) publication.
 - 🎤 Presented research at national and international conferences.
 - 🎖️ Received the **Director's Letter of Recommendation** for contributions to academics, research, leadership, and extracurricular activities.
-- 🌍 Selected for an Erasmus+ research mobility opportunity at the Technical University of Crete, Greece.
+- 🌍 Participated in an Erasmus+ research mobility opportunity at the Technical University of Crete, Greece.
 - 🎤 Contributed to leadership and community initiatives through TEDxBistupur, NSS, technical competitions, and innovation challenges.
 
 ---
@@ -113,24 +113,20 @@ I'm passionate about building AI systems that bridge research and real-world imp
 ## Education
 
 🎓 **University at Buffalo, State University of New York (SUNY)**  
-MS in Engineering Science — Data Science  
-*August 2026 – June 2028*
+MS in Engineering Science - Data Science  
+*August 2026 - June 2028*
 
 🎓 **National Institute of Technology (NIT) Jamshedpur, India**  
-B.Tech  
+Bachelor of Technology 
 *Graduated 2026*
 
 ---
 
-## GitHub Activity
+## GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shruti23-ui&theme=github-compact&hide_border=true" alt="GitHub Contribution Graph" width="100%" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shruti23-ui&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shruti23-ui&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=shruti23-ui&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shruti23-ui&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Most Used Languages" />
 </div>
 
 ---
@@ -145,7 +141,7 @@ B.Tech
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="mailto:spriya3@buffalo.edu">
-    <img src="https://img.shields.io/badge/University_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/University_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="University Email" />
   </a>
   <a href="https://shruti23-ui.github.io/Personal-Portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
