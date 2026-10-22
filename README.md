@@ -18,7 +18,6 @@ I'm passionate about building AI systems that bridge research and real-world imp
 - 🤖 **Research interests:** Computer Vision, Medical AI, Generative AI, Agentic Systems, and ML-based Anomaly Detection.
 - 💼 **Industry experience:** Data Science at PayPal and Computer Vision at Sarvam.ai.
 - 🔬 **Research experience:** DYSL-DRDO, Technical University of Crete, and the Machine Vision and Intelligence Lab at NIT Jamshedpur.
-- 🚀 **Startup experience:** Founding Engineer and Chief of Staff at ByteSky Technologies, working on AI/ML solutions and GPU computing infrastructure.
 - 📄 **Research:** Medical image analysis, brain lesion detection, and ML-based anomaly detection.
 - 🌱 **Currently exploring:** Agentic AI, advanced deep learning architectures, and scalable ML systems.
 
