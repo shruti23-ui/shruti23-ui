@@ -88,8 +88,7 @@ I'm passionate about building AI systems that bridge research and real-world imp
 - Explored AI/ML approaches for optimization of 3D and 4D printing techniques involving Nitinol.
 
 ### 🧠 Visiting Student Researcher - Technical University of Crete, Greece
-- Participated through the Erasmus+ program.
-- Conducted research involving MRI brain lesion detection and ML-based anomaly detection.
+- Participated through the Erasmus+ program and conducted research involving MRI brain lesion detection and ML-based anomaly detection.
 
 ### 🏭 Researcher - Machine Vision and Intelligence Lab, NIT Jamshedpur
 - Worked on steel surface defect detection and classification using Vision Transformers.
@@ -117,7 +116,7 @@ MS in Engineering Science - Data Science
 *August 2026 - June 2028*
 
 🎓 **National Institute of Technology (NIT) Jamshedpur, India**  
-Bachelor of Technology 
+B.Tech. 
 *Graduated 2026*
 
 ---
